@@ -15,7 +15,10 @@ export const GAME_ID_V16 = gameIdOf(MANIFEST_V16);
 const HOSTED = new URL('../hosted-v16/', import.meta.url);
 const hosted = JSON.parse(readFileSync(new URL('hosted.json', HOSTED), 'utf8'));
 /** What a launcher loads from this module (ARENA_APPS): version 15's registration under version 16's manifest, with its hosted client. */
-export const GAME = Object.freeze({ ...V15, manifest: MANIFEST_V16, gameId: GAME_ID_V16, clientUrls: [new URL('client.html', HOSTED).href],
+// its cores are version 15's, marked to run under the version-40 rules its manifest requires (arena-node plugins.js, kanban #4453): a copy of
+// each, since version 15's are handed frozen
+const CORES = new Map([...V15.cores].map(([hash, core]) => [hash, { ...core, v40: true }]));
+export const GAME = Object.freeze({ ...V15, cores: CORES, manifest: MANIFEST_V16, gameId: GAME_ID_V16, clientUrls: [new URL('client.html', HOSTED).href],
   assets: hosted.assets.map((a) => ({ url: new URL(a.file, HOSTED).href, type: a.type, hash: a.hash })) });
 /** A version-16 round's fields: version 15's, under its game. */
 export const RPS_ROUND_FIELDS_V16 = Object.freeze({ ...RPS_ROUND_FIELDS_V15, gameId: GAME_ID_V16 });
