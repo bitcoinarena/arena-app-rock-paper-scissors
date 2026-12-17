@@ -1,4 +1,4 @@
-// ROCK PAPER SCISSORS' RULES, AND NOTHING OF THE ENGINE (kanban #233; Daniel 2026-10-09: "the game stays a plugin as much as
+// ROCK PAPER SCISSORS' RULES, AND NOTHING OF THE ENGINE (kanban #233; the owner 2026-10-09: "the game stays a plugin as much as
 // possible"). The engine hands this adapter the moves its players revealed and maps the verdicts onto its own payout rule
 // (arena-protocol/src/head-to-head.js); what beats what is only here.
 //
