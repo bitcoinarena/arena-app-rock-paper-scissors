@@ -1,0 +1,42 @@
+{
+ "game": "rock-paper-scissors",
+ "client": "c2159d48339c5ab1dcf6a033a9e45c2a467794248c8511ab29b44fbf5f4ce731",
+ "assets": [
+  {
+   "hash": "d8832a9024b75d11e24016d15629b8b4f344977cabc9829a9ee51a24aaab3f61",
+   "type": "js",
+   "size": 97437,
+   "file": "assets/d8832a9024b75d11e24016d15629b8b4f344977cabc9829a9ee51a24aaab3f61.js"
+  },
+  {
+   "hash": "03464721943ac38b08518cf9f07cbb739c6d8e076ba32c2b812c32fc423a11f5",
+   "type": "js",
+   "size": 3807946,
+   "file": "assets/03464721943ac38b08518cf9f07cbb739c6d8e076ba32c2b812c32fc423a11f5.js"
+  },
+  {
+   "hash": "faff294530069a588b9a816a5d5249f1c0d87eb4a17083987e8223f6d17e86f6",
+   "type": "js",
+   "size": 20734,
+   "file": "assets/faff294530069a588b9a816a5d5249f1c0d87eb4a17083987e8223f6d17e86f6.js"
+  },
+  {
+   "hash": "a1d40c0e797f879de6b030b8b3146799399dd25bc1f48f598291538796a513f1",
+   "type": "js",
+   "size": 669655,
+   "file": "assets/a1d40c0e797f879de6b030b8b3146799399dd25bc1f48f598291538796a513f1.js"
+  },
+  {
+   "hash": "9270f968140d6f2b125c8e24cf28ebe46086d02acc8baf454c9c9f9b9a0b5484",
+   "type": "js",
+   "size": 48314,
+   "file": "assets/9270f968140d6f2b125c8e24cf28ebe46086d02acc8baf454c9c9f9b9a0b5484.js"
+  },
+  {
+   "hash": "616491575f4af27a7842b69e55e9829474d9ecb0eeabfb32b44dc2dcb8c12537",
+   "type": "js",
+   "size": 19660,
+   "file": "assets/616491575f4af27a7842b69e55e9829474d9ecb0eeabfb32b44dc2dcb8c12537.js"
+  }
+ ]
+}
